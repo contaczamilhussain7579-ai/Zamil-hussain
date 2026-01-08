@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মোঃ জামিল হুসাইন - ডিজিটাল মার্কেটার</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Hind Siliguri', 'Segoe UI', 'SolaimanLipi', 'Kalpurush', sans-serif;
+        }
+        
+        :root {
+            --primary: #1A5276;
+            --secondary: #E74C3C;
+            --accent: #3498DB;
+            --light: #F9F9F9;
+            --dark: #2C3E50;
+            --gray: #7F8C8D;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            direction: ltr;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--secondary);
+            margin-left: 5px;
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            color: var(--accent);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 30px;
+            position: relative;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 17px;
+            padding: 5px 0;
+        }
+        
+        nav ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            left: 0;
+            bottom: -5px;
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: white;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 82, 118, 0.85), rgba(26, 82, 118, 0.9)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+            margin-bottom: -50px;
+        }
+        
+        .hero h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+        
+        .hero p {
+            font-size: 22px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #eee;
+        }
+        
+        .highlight {
+            color: var(--secondary);
+            font-weight: 700;
+            background: rgba(255,255,255,0.1);
+            padding: 0 10px;
+            border-radius: 4px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+            letter-spacing: 0.5px;
+        }
+        
+        .cta-button:hover {
+            background-color: #c0392b;
+            transform: translateY(-5px);
+            box-shadow: 0 7px 20px rgba(231, 76, 60, 0.4);
+        }
+        
+        /* Section Styling */
+        section {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 40px;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h3 {
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 25px;
+            line-height: 1.3;
+        }
+        
+        .about-text p {
+            color: var(--gray);
+            margin-bottom: 20px;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+        
+        .about-text ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+        
+        .about-text ul li {
+            margin-bottom: 10px;
+            color: var(--gray);
+        }
+        
+        .about-text ul li i {
+            color: var(--secondary);
+            margin-right: 10px;
+        }
+        
+        .profile-img {
+            flex: 1;
+            text-align: center;
+            position: relative;
+        }
+        
+        .profile-img-container {
+            width: 350px;
+            height: 350px;
+            margin: 0 auto;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 8px solid white;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            position: relative;
+            transition: all 0.5s ease;
+        }
+        
+        .profile-img-container:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .profile-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .profile-img-container:hover img {
+            transform: scale(1.1);
+        }
+        
+        .profile-badge {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            background: var(--secondary);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+            z-index: 2;
+        }
+        
+        /* Skills Section */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .skill-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 35px 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: all 0.4s ease;
+            border-top: 4px solid var(--accent);
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .skill-icon {
+            font-size: 48px;
+            color: var(--accent);
+            margin-bottom: 25px;
+            display: inline-block;
+            background: rgba(52, 152, 219, 0.1);
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            text-align: center;
+            border-radius: 50%;
+        }
+        
+        .skill-card h3 {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .skill-card p {
+            color: var(--gray);
+            line-height: 1.7;
+        }
+        
+        /* Services Section */
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 35px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: all 0.4s ease;
+            border-bottom: 4px solid transparent;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-bottom-color: var(--secondary);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .service-card i {
+            font-size: 48px;
+            color: var(--secondary);
+            margin-bottom: 25px;
+            display: inline-block;
+            background: rgba(231, 76, 60, 0.1);
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            border-radius: 50%;
+        }
+        
+        .service-card h3 {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+        
+        .service-card p {
+            color: var(--gray);
+            line-height: 1.7;
+        }
+        
+        /* Contact Section */
+        .contact-container {
+            display: flex;
+            gap: 60px;
+        }
+        
+        .contact-info {
+            flex: 1;
+        }
+        
+        .contact-info h3 {
+            font-size: 28px;
+            color: var(--primary);
+            margin-bottom: 25px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            transition: transform 0.3s;
+        }
+        
+        .contact-item:hover {
+            transform: translateX(5px);
+        }
+        
+        .contact-item i {
+            font-size: 24px;
+            color: var(--accent);
+            margin-right: 20px;
+            width: 40px;
+            flex-shrink: 0;
+        }
+        
+        .contact-item div h4 {
+            font-size: 18px;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+        
+        .contact-item div p {
+            color: var(--gray);
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 40px;
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 50px;
+            font-size: 22px;
+            transition: all 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--secondary);
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+        }
+        
+        .contact-form {
+            flex: 1;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+        
+        .contact-form h3 {
+            font-size: 28px;
+            color: var(--primary);
+            margin-bottom: 25px;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border 0.3s;
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+        
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: var(--accent);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 60px 0 30px;
+            text-align: center;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 30px 0;
+            gap: 20px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 17px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+        
+        .copyright {
+            color: #aaa;
+            margin-top: 40px;
+            font-size: 15px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: rgba(255,255,255,0.1);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            color: white;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1100px) {
+            .contact-container {
+                gap: 40px;
+            }
+            
+            .profile-img-container {
+                width: 300px;
+                height: 300px;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .contact-container {
+                flex-direction: column;
+            }
+            
+            .hero h1 {
+                font-size: 42px;
+            }
+            
+            .profile-img-container {
+                width: 280px;
+                height: 280px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: row;
+                justify-content: space-between;
+                text-align: left;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--primary);
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            
+            nav.active {
+                display: block;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                margin-top: 0;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+                margin-left: 0;
+            }
+            
+            .hero {
+                padding: 100px 0;
+                clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+            }
+            
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 19px;
+            }
+            
+            section {
+                padding: 80px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 34px;
+            }
+            
+            .contact-form {
+                padding: 30px;
+            }
+            
+            .profile-img-container {
+                width: 250px;
+                height: 250px;
+            }
+            
+            .profile-badge {
+                padding: 6px 15px;
+                font-size: 14px;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding: 80px 0;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .section-title h2 {
+                font-size: 28px;
+            }
+            
+            .skills-container, .services-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .profile-img-container {
+                width: 220px;
+                height: 220px;
+                border-width: 5px;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .cta-button, .mobile-menu, .social-icons, .badges, .profile-badge {
+                display: none !important;
+            }
+            
+            body {
+                font-size: 12pt;
+                line-height: 1.5;
+            }
+            
+            .container {
+                width: 100%;
+                max-width: 100%;
+            }
+            
+            section {
+                padding: 40px 0;
+                page-break-inside: avoid;
+            }
+            
+            .hero {
+                background: none !important;
+                color: black !important;
+                padding: 30px 0 !important;
+                clip-path: none !important;
+                margin-bottom: 0 !important;
+            }
+            
+            .hero h1, .hero p {
+                color: black !important;
+            }
+            
+            .skill-card, .service-card, .contact-item, .contact-form {
+                box-shadow: none !important;
+                border: 1px solid #ddd !important;
+            }
+            
+            .profile-img-container {
+                border: 3px solid #ddd !important;
+                box-shadow: none !important;
+            }
+        }
+        
+        /* Animation for elements */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .fade-in {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        /* Photo upload indicator */
+        .photo-upload-note {
+            text-align: center;
+            margin-top: 20px;
+            color: var(--gray);
+            font-size: 15px;
+        }
+        
+        .photo-upload-note i {
+            color: var(--accent);
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo"><i class="fas fa-chart-line"></i>জামিল<span>হুসাইন</span></a>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">হোম</a></li>
+                    <li><a href="#about">আমার সম্পর্কে</a></li>
+                    <li><a href="#skills">দক্ষতা</a></li>
+                    <li><a href="#services">সেবাসমূহ</a></li>
+                    <li><a href="#contact">যোগাযোগ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1 class="fade-in">মোঃ জামিল হুসাইন</h1>
+            <p class="fade-in"><span class="highlight">ডিজিটাল মার্কেটার</span> | কনটেন্ট স্ট্রাটেজিস্ট</p>
+            <p class="fade-in">ফেসবুক, ইনস্টাগ্রাম এবং ইউটিউব ভিত্তিক ব্র্যান্ড প্রোমোশন, কনটেন্ট স্ট্রাটেজি ও অডিয়েন্স গ্রোথ নিয়ে কাজ করি। কম বাজেটে সর্বোচ্চ রিচ ও এনগেজমেন্ট নিশ্চিত করাই আমার মূল লক্ষ্য।</p>
+            <a href="#contact" class="cta-button fade-in">যোগাযোগ করুন</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>আমার সম্পর্কে</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>রেজাল্ট-ফোকাসড ডিজিটাল মার্কেটার</h3>
+                    <p>আমি একজন সৃজনশীল কনটেন্ট ক্রিয়েটর এবং ডিজিটাল মার্কেটার। ফেসবুক, ইনস্টাগ্রাম এবং ইউটিউব ভিত্তিক মার্কেটিং স্ট্রাটেজি ডিজাইন করা, কনটেন্ট প্ল্যানিং এবং অডিয়েন্স এনগেজমেন্ট বৃদ্ধি নিয়ে আমি কাজ করি।</p>
+                    <p>বাংলাদেশের টার্গেট অডিয়েন্স সম্পর্কে গভীর ধারণা রাখি, যা আমাকে স্থানীয় ব্যবসার জন্য কার্যকর মার্কেটিং কৌশল তৈরি করতে সহায়তা করে।</p>
+                    <p>আমি AI টুলস (Suno AI, Image Prompt) ব্যবহার করে ইউনিক ও দর্শক-ফ্রেন্ডলি কনটেন্ট তৈরিতে বিশেষজ্ঞ।</p>
+                    
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> <strong>ইমেইল:</strong> mdzamilhussain7579@gmail.com</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>লোকেশন:</strong> বাংলাদেশ</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>পেশা:</strong> ডিজিটাল মার্কেটার | কনটেন্ট স্ট্রাটেজিস্ট</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>অভিজ্ঞতা:</strong> ৩+ বছর ডিজিটাল মার্কেটিং</li>
+                    </ul>
+                </div>
+                <div class="profile-img">
+                    <div class="profile-img-container">
+                        <!-- আপনার নিজের প্রোফাইল ছবি এখানে যোগ করুন -->
+                        <!-- আপনার ছবির নাম "Shadhin.png" হলে নিচের লাইন ব্যবহার করুন -->
+                        <img src="Shadhin.png" alt="মোঃ জামিল হুসাইন - ডিজিটাল মার্কেটার">
+                        <div class="profile-badge">
+                            Digital Marketer
+                        </div>
+                    </div>
+                    <div class="photo-upload-note">
+                        <i class="fas fa-info-circle"></i>আপনার নিজের প্রোফাইল ছবি যোগ করতে "Shadhin.png" ফাইলটি একই ফোল্ডারে রাখুন
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" style="background-color: #f0f5ff;">
+        <div class="container">
+            <div class="section-title">
+                <h2>মূল দক্ষতা</h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>ফেসবুক ও ইনস্টাগ্রাম মার্কেটিং</h3>
+                    <p>পেজ সেটআপ ও অপ্টিমাইজেশন, কনটেন্ট প্ল্যানিং, এড ক্যাম্পেইন ম্যানেজমেন্ট, অডিয়েন্স টার্গেটিং, এনালিটিক্স রিভিউ</p>
+                </div>
+                
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>ইউটিউব চ্যানেল গ্রোথ স্ট্রাটেজি</h3>
+                    <p>কনটেন্ট প্ল্যানিং, থাম্বনেল ডিজাইন, SEO অপ্টিমাইজেশন, অডিয়েন্স রিটেনশন, মনিটাইজেশন স্ট্রাটেজি</p>
+                </div>
+                
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>কনটেন্ট প্ল্যানিং ও ক্যাপশন রাইটিং</h3>
+                    <p>মাসিক কনটেন্ট ক্যালেন্ডার, এড কপি রাইটিং, স্টোরি টেলিং, ব্র্যান্ড ভয়েস ডেভেলপমেন্ট</p>
+                </div>
+                
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>এড ক্যাম্পেইন স্ট্রাটেজি</h3>
+                    <p>ব্র্যান্ড অ্যাওয়ারনেস, লিড জেনারেশন, সেলস ক্যাম্পেইন, রিটার্গেটিং, কনভার্সান অপ্টিমাইজেশন</p>
+                </div>
+                
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>পেজ ও ক্যাম্পেইন অ্যানালিসিস</h3>
+                    <p>ডাটা ড্রিভেন ডিসিশন, পারফরম্যান্স ট্র্যাকিং, ROI ক্যালকুলেশন, কম্পিটিটর অ্যানালিসিস</p>
+                </div>
+                
+                <div class="skill-card fade-in">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI টুলস (কনটেন্ট, ইমেজ ও এড প্রম্পট)</h3>
+                    <p>Suno AI, ChatGPT, Midjourney, DALL-E, ক্যানভা সহ বিভিন্ন AI টুলস ব্যবহার করে কনটেন্ট ক্রিয়েশন</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>আমার সেবাসমূহ</h2>
+            </div>
+            <div class="services-container">
+                <div class="service-card fade-in">
+                    <i class="fas fa-cogs"></i>
+                    <h3>ফেসবুক পেজ সেটআপ ও অপ্টিমাইজেশন</h3>
+                    <p>প্রফেশনাল ফেসবুক পেজ তৈরি, কভার ফটো, প্রোফাইল পিকচার, ইউজারনেম, বায়ো অপ্টিমাইজেশন, পেইজ স্ট্রাটেজি</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>মাসিক কনটেন্ট প্ল্যান</h3>
+                    <p>মাসের জন্য কনটেন্ট ক্যালেন্ডার, পোস্ট আইডিয়া, টপিক রিসার্চ, টাইমিং স্ট্রাটেজি, অডিয়েন্স এনগেজমেন্ট প্ল্যান</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <i class="fas fa-ad"></i>
+                    <h3>এড কপি রাইটিং ও ক্রিয়েটিভ আইডিয়া</h3>
+                    <p>ক্যাচি হেডলাইন, এনগেজিং কনটেন্ট, কল-টু-অ্যাকশন, ভিজ্যুয়াল ক্রিয়েটিভ ডিজাইন, ব্র্যান্ডিং স্ট্রাটেজি</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <i class="fas fa-rocket"></i>
+                    <h3>বুস্টিং ও ক্যাম্পেইন স্ট্রাটেজি</h3>
+                    <p>টার্গেট অডিয়েন্স সিলেকশন, বাজেট অ্যালোকেশন, এ/বি টেস্টিং, পারফরম্যান্স মনিটরিং, ক্যাম্পেইন অপ্টিমাইজেশন</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <i class="fas fa-seedling"></i>
+                    <h3>অর্গানিক + পেইড গ্রোথ প্ল্যান</h3>
+                    <p>অর্গানিক রিচ বৃদ্ধির কৌশল এবং পেইড ক্যাম্পেইনের সমন্বয়ে সম্পূর্ণ গ্রোথ প্ল্যান, লং টার্ম স্ট্রাটেজি</p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>বিজনেস প্রোমোশন কনটেন্ট</h3>
+                    <p>ফুড, এগ্রো, লোকাল ব্র্যান্ড, ই-কমার্স সহ বিভিন্ন ব্যবসার জন্য প্রোমোশনাল কনটেন্ট ও মার্কেটিং স্ট্রাটেজি</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background-color: #f0f5ff;">
+        <div class="container">
+            <div class="section-title">
+                <h2>যোগাযোগ করুন</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>আমার সাথে যোগাযোগ করুন</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <h4>নাম</h4>
+                            <p>মোঃ জামিল হুসাইন</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>ইমেইল</h4>
+                            <p>mdzamilhussain7579@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>ঠিকানা</h4>
+                            <p>বাংলাদেশ</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-briefcase"></i>
+                        <div>
+                            <h4>পেশা</h4>
+                            <p>ডিজিটাল মার্কেটার | কনটেন্ট স্ট্রাটেজিস্ট</p>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin-top: 40px;">সোশ্যাল মিডিয়া</h3>
+                    <div class="social-icons">
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>দ্রুত বার্তা পাঠান</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">আপনার নাম</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">ইমেইল ঠিকানা</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">বিষয়</label>
+                            <input type="text" id="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">বার্তা</label>
+                            <textarea id="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cta-button" style="width: 100%;">বার্তা পাঠান</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <a href="#" class="logo" style="font-size: 32px;"><i class="fas fa-chart-line"></i>জামিল<span>হুসাইন</span></a>
+            <p style="margin-top: 20px; max-width: 700px; margin-left: auto; margin-right: auto; color: #ddd; font-size: 18px;">ফেসবুক, ইনস্টাগ্রাম এবং ইউটিউব ভিত্তিক ব্র্যান্ড প্রোমোশন, কনটেন্ট স্ট্রাটেজি ও অডিয়েন্স গ্রোথ নিয়ে কাজ করি। কম বাজেটে সর্বোচ্চ রিচ ও এনগেজমেন্ট নিশ্চিত করাই আমার মূল লক্ষ্য।</p>
+            
+            <div class="badges">
+                <div class="badge">ডিজিটাল মার্কেটিং</div>
+                <div class="badge">কনটেন্ট স্ট্রাটেজি</div>
+                <div class="badge">সোশ্যাল মিডিয়া মার্কেটিং</div>
+                <div class="badge">এড ক্যাম্পেইন ম্যানেজমেন্ট</div>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#home">হোম</a>
+                <a href="#about">আমার সম্পর্কে</a>
+                <a href="#skills">দক্ষতা</a>
+                <a href="#services">সেবাসমূহ</a>
+                <a href="#contact">যোগাযোগ</a>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; ২০২৩ মোঃ জামিল হুসাইন। সকল স্বত্ব সংরক্ষিত।</p>
+                <p style="margin-top: 10px; font-size: 15px;">এই পোর্টফোলিওটি আপনি PDF, ওয়েবসাইট, Fiverr, Upwork এবং ক্লায়েন্ট প্রপোজালে ব্যবহার করতে পারেন।</p>
+                <p style="margin-top: 5px; font-size: 14px;">ইমেইল: mdzamilhussain7579@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelector('nav').classList.remove('active');
+            });
+        });
+        
+        // Simple form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // In a real application, you would send this data to a server
+            // For this example, we'll just show an alert
+            alert(`ধন্যবাদ ${name}! আপনার বার্তা পাঠানো হয়েছে। আমি শীঘ্রই আপনার ইমেইল (${email}) এ যোগাযোগ করব।`);
+            
+            // Reset the form
+            document.getElementById('contactForm').reset();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all skill and service cards
+        document.querySelectorAll('.skill-card, .service-card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
